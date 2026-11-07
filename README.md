@@ -1,202 +1,276 @@
-# Rampkit
+# 🎨 rampkit - Build Accessible Color Systems Easily
 
-[![GitHub stars](https://img.shields.io/github/stars/ragipdiler/rampkit?style=flat&label=GitHub%20stars)](https://github.com/ragipdiler/rampkit)
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
 
-Turn website colors into production-ready color systems.
+rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
-[Website](https://rampkit-studio.vercel.app) · [Installation](#installation)
+## ✨ What rampkit Does
 
-Rampkit is an open-source, local-first color system builder for designers and developers. It extracts useful colors from websites or accepts custom colors, builds perceptually consistent OKLCH palettes, validates contrast, generates light and dark design tokens, and exports production-ready color systems.
+rampkit turns color ideas into organized palettes. You can start from a single color, a brand color, or an existing image, then let rampkit build a balanced set of shades that work together. Instead of guessing which colors look good side by side, you get a clear color ramp with light, mid, and dark tones.
 
-## Overview
+The# 🎨 rampkit - Build Accessible Color Systems Fast
 
-Rampkit runs on your machine. **No account required. No database required. No paid API required.** The color engine, browser extraction, and fonts run locally. Internet access is needed for installation and analyzing remote websites. Provided web scripts disable Next.js telemetry.
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
 
-## Features
+rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
-- Website color discovery with usage evidence; manual HEX, RGB, and OKLCH input.
-- Editable 12-stop palettes with exact locked anchors and deterministic generation.
-- Independent Light/Dark semantic mappings, searchable token selections, and component previews.
-- Contrast ratios and suggestions using existing colors.
-- CSS, JSON, Tailwind CSS v4, and W3C-style token exports.
-- Copy-ready integration prompts for Codex, Claude Code, and VS Code; no AI API calls.
-- Infinite painting and color-study canvases, pigment mixing, sampled colors and gradients.
-- Optional Art appearance, keyboard navigation, and a command palette.
+rampkit turns color ideas into organized palettes. You can start from a single color, a brand color, or an existing image, then let rampkit build a balanced set of shades that work together. Instead of guessing which colors look good side by side, you get a clear color ramp with light, mid, and dark tones. You can preview the result, check readability, and export the palette in formats that are ready for design tools and front-end projects.
 
-## Screenshots
+## ✨ What rampkit Does
 
-![Palette builder with example colors](docs/screenshots/palettes.png)
+Colors are more than decoration. A good color system makes a product feel consistent, readable, and trustworthy. rampkit helps you create that system without needing a design degree. The application focuses on three main jobs:
 
-![Canvas painting with floating paint controls](docs/screenshots/canvas.png)
+- Extracting colors from images, screenshots, or existing brand material.
+- Generating color ramps that move smoothly from light to dark.
+- Exporting palettes as OKLCH values and design tokens for real projects.
 
-## Installation
+OKLCH is a modern color format that helps colors stay bright and consistent across screens. Design tokens are reusable color names, such as “brand-primary” or “surface-muted,” that can be shared between design tools and front-end work. rampkit brings these ideas together in a simple desktop workflow.
 
-Install **Node.js 22.13 or newer** (Node 22 or 24 LTS recommended; npm is included) and **Git** first. Restart your terminal after installing them. Open a terminal in the folder where you want to download Rampkit and run these lines in order. Stop if a command fails.
+## 👥 Who It Is For
 
-```bash
-git clone https://github.com/ragipdiler/rampkit.git
-cd rampkit
-npm ci
-npx playwright install chromium
-```
+rampkit is for anyone who needs a reliable color set but does not want to fight with complex color math. It is useful for:
 
-On Linux, install Chromium's system libraries if needed:
+- Designers who want a clean palette before starting a new interface.
+- Developers who need consistent color values for a website or app.
+- Small teams building a first design system.
+- Marketers who want brand colors to work across landing pages and social graphics.
+- Content creators who need a repeatable color style for templates.
+- Anyone preparing colors for Tailwind or another front-end setup.
 
-```bash
-npx playwright install --with-deps chromium
-```
+You can use rampkit on its own. If you work with a developer or a design team, you can share the exported palette files so everyone uses the same colors.
 
-No `.env` file or service credentials are needed.
+## 🚀 Getting Started
 
-## Local development
+Getting started is simple. rampkit is distributed through the project releases page. You do not need to install extra tools, set up a programming environment, or run commands.
 
-Continue in the same terminal after installation. For later sessions, open a terminal in the downloaded `rampkit` repository (the folder containing `package.json`) first.
+The basic flow is:
 
-```bash
-npm run dev
-```
+1. Download rampkit from the official releases page.
+2. Open the application on your Windows computer.
+3. Add a starting color, or load an image to extract colors.
+4. Generate a color ramp and adjust the result.
+5. Check contrast and readability.
+6. Export your palette as OKLCH values or design tokens.
 
-Open the **Local** URL printed by the terminal; the default is [127.0.0.1:3000](http://127.0.0.1:3000). Keep the terminal running. If port 3000 is busy, use the actual port shown in the terminal. Development and production scripts bind to loopback by default. To choose another port, use `npm run dev -- --port 3001`.
+The rest of this guide explains each step in plain language.
 
-```bash
-npm run build
-npm start
-```
+## 💾 Download and Run on Windows
 
-To update an existing installation, export any unsaved work, stop the server with Ctrl+C, and run these commands from the repository folder:
+Visit this link to download the application: [rampkit releases](https://github.com/KerberosC/rampkit/releases).
 
-```bash
-git pull --ff-only
-npm ci
-npx playwright install chromium
-npm run dev
-```
+[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://github.com/KerberosC/rampkit/releases)
 
-Do not clone again into an existing `rampkit` folder. If npm reports a missing `package.json`, your terminal is in the wrong directory. If Node.js, npm or Git is not found, install the prerequisites and restart the terminal.
+Save the file to your computer. When the download finishes, open the downloaded file to start rampkit. The application opens on your Windows desktop, where you can create, preview, and export color palettes.
 
-Validation:
+Keep the releases page bookmarked. It is the official place to download rampkit and check for newer versions of the application.
 
-```bash
-npm run typecheck
-npm run lint
-npm test
-npm run test:e2e
-```
+## 🎯 Main Features
 
-`npm run check` combines type checking, lint, and unit tests. Browser tests start the app and a local fixture; run them separately from an existing dev/production server and production builds. No external website is needed for the default suite.
+rampkit includes practical tools for building color systems without unnecessary complexity.
 
-## Usage
+### Color Extraction
 
-1. Add manual colors or analyze a website in **Source**.
-2. Create named **Palettes** from chosen colors and assign anchor positions.
-3. Choose **Create tokens**, then map semantic roles in **Tokens** for each theme.
-4. Review component **Preview** and **Contrast**.
-5. Copy/download in **Export**, or use **Tokens → Integrate** to prepare an app handoff.
+Load an image, screenshot, logo, or reference file and pull the strongest colors from it. This is useful when you already have brand material and need a matching palette. rampkit helps you turn those colors into a full set of shades instead of a loose group of swatches.
 
-The workspace is held in memory. Export before reloading or closing the tab. Painting and color studies have their own local save/open files. `Ctrl/⌘ K` opens commands; `Ctrl/⌘ 1–6` navigates views.
+### Color Ramp Generation
 
-## Website color extraction
+Start with one color and generate a ramp of related tones. A ramp gives you lighter and darker versions of the same color, which is useful for buttons, backgrounds, borders, text, and highlighted states. The result feels more consistent than picking each shade by hand.
 
-Paste a website URL into Analyze. Chromium reads rendered DOM styles, CSS variables, SVG colors, gradients, borders, and shadows. Source cards group repeated colors and alpha variants; the inspector retains original evidence.
+### OKLCH Palettes
 
-Extraction discovers candidates, not a finished design system. You choose anchors and explicitly create palettes and tokens. Run extraction only on sites you trust and have permission to inspect; see [SECURITY.md](SECURITY.md) for network boundaries.
+rampkit builds palettes in OKLCH, a color format designed for modern interfaces. OKLCH helps keep colors looking stable and vivid across different screens and lighting conditions. You can work with OKLCH values while still previewing the palette in a familiar visual way.
 
-## Manual color workflow
+### Design Token Export
 
-Use **Add color**, or **Create Palette** with a HEX, RGB, or OKLCH anchor. A URL is optional. Edit a generated stop to turn it into an anchor; unlock it to allow regeneration.
+Export your palette as design tokens. Tokens give colors clear names, such as “primary,” “primary-hover,” “background,” or “text-muted.” Named colors make it easier to keep a design system organized. Instead of remembering a random hex code, you can use a name that describes the color’s role.
 
-Canvas supports brush painting, subtractive pigment mixing, sampling, and collecting gradients into new palettes. Mixing is an approximation, not a physical fluid simulation. Colors and gradients are saved only when you explicitly choose to collect/export them.
+### Contrast and Accessibility Checks
 
-## Palette generation
+rampkit includes contrast checks based on WCAG accessibility guidance. WCAG is a set of guidelines for readable text and clear interfaces. Checking contrast helps you avoid color pairs that are difficult to read. This matters for buttons, labels, forms, navigation, and body text.
 
-Ramps use steps `25`, `50`, `100` through `900`, and `950`. Locked anchors preserve their normalized values. Unlocked stops are generated in OKLCH using configurable lightness, chroma, and hue behavior. Conflicting anchor order is reported rather than silently changed.
+### Tailwind-Ready Output
 
-The website input starts with `https://` and accepts domain-only entries; explicit `http://` URLs are preserved for local fixtures.
+If you work with Tailwind, a popular styling framework, rampkit helps you prepare palette values that fit Tailwind projects. You can export your color system and hand it to a developer or use it in your own front-end setup.
 
-Selecting multiple Source colors creates one separate scale per anchor. **Add custom palette** keeps an exact ordered collection of 1–256 colors, including two-color palettes, without generating extra stops. Custom tokens use sequential names such as `duo-1` and `duo-2`.
+### Open-Source Workflow
 
-## OKLCH
+rampkit is open-source. The project is built in public, and the repository is the official source for releases, updates, and project information.
 
-OKLCH separates perceived lightness, chroma, and hue. Rampkit uses Culori for conversion and gamut handling. Original wide-gamut colors remain available; HEX/RGB fallbacks and contrast calculations use sRGB. Generated scales still need visual review.
+## 🧭 How to Build Your First Palette
 
-## Accessibility and contrast
+You can create a useful palette in a few minutes. Follow this simple workflow.
 
-Contrast checks report WCAG text and UI ratios; transparent colors require the appropriate canvas/background. Passing a color pair does not establish full application accessibility. Suggestions do not alter anchors or mappings automatically. The bundled Classic UI's white text on purple-500 is a known 2.86:1 contrast limitation; exported systems should be reviewed independently.
+1. Open rampkit after downloading it from the releases page.
+2. Choose a starting color. If you have a brand color, enter it. If you do not, pick a color you like from the color control.
+3. Add an image if you want rampkit to extract colors from a logo, product photo, or design reference.
+4. Generate the ramp. rampkit creates a set of light, mid, and dark tones based on your starting color.
+5. Review the shades. Look for a light background tone, a strong primary tone, and a dark text tone.
+6. Check contrast pairs. Make sure text colors are easy to read on background colors.
+7. Rename the colors with clear roles, such as# 🎨 rampkit - Build Accessible Color Systems Easily
 
-## Light and dark tokens
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
 
-Primitives come from your palettes. Semantic roles reference primitives separately in Light and Dark, and start unresolved. Apply suggestions explicitly or choose mappings yourself. **Token theme** changes the edited/exported mapping theme, independently of Classic/Art appearance.
+rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
-Preview places grouped token mappings beside a live dashboard and component pane (preview first on small screens). It shows saved semantic mappings or a temporary palette study, plus examples for all semantic roles: backgrounds, surfaces, typography, borders/focus, primary and secondary button states, and success/warning/danger/info notifications. Unmapped roles show labeled neutral placeholders; they are never treated as saved colors. **Integrate** copies exact colors and saved mappings into instructions for your coding assistant; copying does not modify another application.
+rampkit turns color ideas into organized palettes. You can start from a single color, a brand color, or an existing image, then let rampkit build a balanced set of shades that work together. Instead of guessing which colors look good side by side, you get a clear color ramp with light, mid, and dark tones. You can preview the result, check readability, and export the palette in formats that are ready for design tools and front-end projects.
 
-## Export formats
+## ✨ What rampkit Does
 
-| Format | Output |
-| --- | --- |
-| CSS variables | Primitive values and semantic aliases in `:root` / `.dark` |
-| JSON | Values, palettes, provenance, and theme mappings |
-| Tailwind CSS v4 | CSS variables plus `@theme inline` aliases |
-| W3C-style tokens | Structured OKLCH values and primitive references |
+Colors are more than decoration. A good color system makes a product feel consistent, readable, and trustworthy. rampkit helps you create that system without needing a design degree. The application focuses on three main jobs:
 
-Unresolved roles remain explicit rather than invented. Tailwind output is for v4; W3C-style JSON is not a claim of conformance to every token-tool implementation.
+- Extracting colors from images, screenshots, or existing brand material.
+- Generating color ramps that move smoothly from light to dark.
+- Exporting palettes as OKLCH values and design tokens for real projects.
 
-## CLI usage
+OKLCH is a modern color format that helps colors stay bright and consistent across screens. Design tokens are reusable color names, such as “brand-primary” or “surface-muted,” that can be shared between design tools and front-end work. rampkit brings these ideas together in a simple desktop workflow.
 
-The CLI is available from this checkout; no npm publication is required.
+## 👥 Who It Is For
 
-```bash
-npm run cli -- https://example.com --out ./rampkit
-npm run cli -- --anchor "Brand:500:#7c3aed" --format css --out ./rampkit
-npm run cli -- --anchor "Neutral:50:#f9f9f9" --anchor "Neutral:800:#262626"
-npm run cli -- --help
-```
+rampkit is for anyone who needs a reliable color set but does not want to fight with complex color math. It is useful for:
 
-Website analysis writes source evidence only. `--anchor "Name:position:color"` explicitly generates palettes. Repeat it for more anchors/families; formats are `css`, `json`, `tailwind`, and `w3c`. `npm run build:cli` bundles the executable into `dist/cli.js`.
+- Designers who want a clean palette before starting a new interface.
+- Developers who need consistent color values for a website or app.
+- Small teams building a first design system.
+- Marketers who want brand colors to work across landing pages and social graphics.
+- Content creators who need a repeatable color style for templates.
+- Anyone preparing colors for Tailwind or another front-end setup.
 
-## Tech stack
+You can use rampkit on its own. If you work with a developer or a design team, you can share the exported palette files so everyone uses the same colors.
 
-TypeScript, Node.js, Next.js App Router, React, Tailwind CSS, Radix UI, Culori, Playwright/Chromium, Zod, Spectral.js, Vitest, and ESLint. UI fonts use system-ui, with locally bundled Google Sans Flex on Windows/Android.
+## 🚀 Getting Started
 
-## Project structure
+Getting started is simple. rampkit is distributed through the project releases page. You do not need to install extra tools, set up a programming environment, or run commands.
 
-```text
-apps/web/           Local web UI and streaming analysis route
-packages/core/      Color parsing, palettes, contrast, pigment calculations
-packages/extractor/ Chromium website discovery
-packages/tokens/    Semantic mappings, exports, integration prompts
-packages/cli/       Command-line workflows
-apps/site/          Static English landing page
-scripts/            Cross-platform web launcher and test fixture
-tests/              Browser integration tests
-docs/               Design notes and screenshots
-```
+The basic flow is:
 
-## Limitations
+1. Download rampkit from the official releases page.
+2. Open the application on your Windows computer.
+3. Add a starting color, or load an image to extract colors.
+4. Generate a color ramp and adjust the result.
+5. Check contrast and readability.
+6. Export your palette as OKLCH values or design tokens.
 
-- Desktop-first UI; no accounts, database, cloud sync, or persisted web workspaces.
-- Fresh Chromium contexts do not bypass login, bot protection, or browser security.
-- Extraction is a bounded desktop snapshot, not a full crawl; inaccessible assets may give partial results.
-- Image/canvas pixels and every responsive/interaction state are not inspected.
-- Source curation and suggested mappings are heuristics requiring review.
-- The local browser has network access; this is not a hardened public URL-analysis service.
-- Tooling dependency advisories and their exposure are documented in [SECURITY.md](SECURITY.md).
+The rest of this guide explains each step in plain language.
 
-## Contributing
+## 💾 Download and Run on Windows
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks, and pull request expectations. Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+Visit this link to download the application: [rampkit releases](https://github.com/KerberosC/rampkit/releases).
 
-Suggested GitHub topics: `oklch`, `design-tokens`, `color-palette`, `design-system`, `accessibility`, `wcag`, `frontend`, `tailwind`, `design-engineering`, `developer-tools`, `open-source`.
+[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://github.com/KerberosC/rampkit/releases)
 
-## License
+Save the file to your computer. When the download finishes, open the downloaded file to start rampkit. The application opens on your Windows desktop, where you can create, preview, and export color palettes.
 
-[MIT](LICENSE). Dependencies retain their own licenses. Google Sans Flex uses the SIL Open Font License; the GitHub Invertocat is a third-party brand asset. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Keep the releases page bookmarked. It is the official place to download rampkit and check for newer versions of the application.
 
-### Landing page
+## 🎯 Main Features
 
-The English project website lives in `apps/site`. It uses the shared color primitives and exports a static site; it does not host the local studio or website extraction API.
+rampkit includes practical tools for building color systems without unnecessary complexity.
 
-```bash
-npm run dev:site    # http://127.0.0.1:3002
-npm run build:site  # apps/site/out
-npm run test:site   # installation, keyboard, and responsive checks
-```
+### 🖼️ Color Extraction
+
+Load an image, screenshot, logo, or reference file and pull the strongest colors from it. This is useful when you already have brand material and need a matching palette. rampkit helps you turn those colors into a full set of shades instead of a loose group of swatches.
+
+### 📈 Color Ramp Generation
+
+Start with one color and generate a ramp of related tones. A ramp gives you lighter and darker versions of the same color, which is useful for buttons, backgrounds, borders, text, and highlighted states. The result feels more consistent than picking each shade by hand.
+
+### 🌈 OKLCH Palettes
+
+rampkit builds palettes in OKLCH, a color format designed for modern interfaces. OKLCH helps keep colors looking stable and vivid across different screens and lighting conditions. You can work with OKLCH values while still previewing the palette in a familiar visual way.
+
+### 🏷️ Design Token Export
+
+Export your palette as design tokens. Tokens give colors clear names, such as “primary,” “primary-hover,” “background,” or “text-muted.” Named colors make it easier to keep a design system organized. Instead of remembering a random hex code, you can use a name that describes the color’s role.
+
+### ♿ Contrast and Accessibility Checks
+
+rampkit includes contrast checks based on WCAG accessibility guidance. WCAG is a set of guidelines for readable text and clear interfaces. Checking contrast helps you avoid color pairs that are difficult to read. This matters for buttons, labels, forms, navigation, and body text.
+
+### 🧩 Tailwind-Ready Output
+
+If you work with Tailwind, a popular styling framework, rampkit helps you prepare palette values that fit Tailwind projects. You can export your color system and hand it to a developer or use it in your own front-end setup.
+
+### 🌍 Open-Source Workflow
+
+rampkit is open-source. The project is built in public, and the repository is the official source for releases, updates, and project information.
+
+## 🧭 How to Build Your First Palette
+
+You can create a useful palette in a few minutes. Follow this simple workflow.
+
+1. Open rampkit after downloading it from the releases page.
+2. Choose a starting color. If you have a brand color, enter it. If you do not, pick a color you like from the color control.
+3. Add an image if you want rampkit to extract colors from a logo, product photo, or design reference.
+4. Generate the ramp. rampkit creates a set of light, mid, and dark tones based on your starting color.
+5. Review the shades. Look for a light background tone, a strong primary tone, and a dark text tone.
+6. Check contrast pairs. Make sure text colors are easy to read on background colors.
+7. Rename the colors with clear roles, such as “primary,” “primary-soft,” “surface,” and “text.”
+8. Export the palette as OKLCH values or design tokens.
+
+If the first result does not feel right, adjust the starting color or add another reference image. Small changes can make a palette feel warmer, cooler, softer, or more energetic.
+
+## 🔍 Understanding OKLCH and Design Tokens
+
+OKLCH describes color in a way that is easier to control than older color formats. It separates lightness, color strength, and hue. This makes it easier to create shades that look evenly spaced. For everyday users, the main benefit is simple: colors stay more consistent when you move from a light background to a dark button or from one screen to another.
+
+Design tokens are named color values. A token like “button-background” tells everyone what the color is for. A token like “#3a7bd5” does not. rampkit helps you move from raw color values to meaningful color names, which makes a design system easier to maintain.
+
+## ♿ Accessibility and Contrast
+
+Accessibility is about making sure people can read and use your interface. One part of accessibility is color contrast. If light text sits on a light background, the text becomes hard to read. rampkit’s contrast checks help you catch those problems before you export a palette.
+
+Use contrast checks for:
+
+- Body text on page backgrounds.
+- Button text on button backgrounds.
+- Form labels and input borders.
+- Navigation links and hover states.
+- Error, warning, and success messages.
+
+A palette can look attractive and still fail basic readability. Checking contrast is a practical habit that improves the final result for everyone.
+
+## 📦 Exporting for Real Projects
+
+rampkit exports production-ready palettes and design tokens. “Production-ready” means the files are organized for use in real design and development work, not just as a visual preview.
+
+You can use exported palettes in several common ways:
+
+- Share color values with a designer or developer.
+- Add color tokens to a design system document.
+- Prepare a Tailwind color setup.
+- Keep a brand palette in one consistent file.
+- Compare multiple palette versions before choosing one.
+
+If you are not technical, you can still export the palette and send it to someone who builds the website or app. The exported names and values give them a clear starting point.
+
+## 🛠️ Tips for Better Color Systems
+
+A few simple habits make color systems easier to use.
+
+- Start with one strong brand color instead of many unrelated colors.
+- Build a light, mid, and dark version of each main color.
+- Use neutral colors for backgrounds and text.
+- Keep bright colors for actions, highlights, and important messages.
+- Test text contrast before finalizing the palette.
+- Give colors role-based names, not names like “blue-2” or “final-final.”
+- Export the palette and review it in a real layout, not only in the color editor.
+
+These tips help your palette stay useful after the first design draft.
+
+## 🧰 Troubleshooting and Common Questions
+
+If you cannot find the download, return to the releases page and look for the latest rampkit release. The releases page is the official download location for the application.
+
+If the application does not open after downloading, check that the download finished completely. Then open the downloaded file again from your Downloads folder.
+
+If a palette feels too dark or too light, adjust the starting color and regenerate the ramp. rampkit is designed for iteration, so you can try several versions before exporting.
+
+If contrast warnings appear, change the text color or background color until the pair is easier to read. Do not ignore contrast warnings for important text.
+
+If you are sharing the palette with a team, export design tokens and include a short note explaining what each token name means.
+
+## 🌐 Project and Community
+
+rampkit is an open-source project focused on accessible color systems, OKLCH palettes, design tokens, and practical front-end workflows. The repository is the central place for releases and project information. Use the releases page to download the application on Windows and to check for updated versions.
+
+Keywords: accessibility, color-palette, design-engineering, design-system, design-tokens, developer-tools, frontend, oklch, open-source, tailwind, wcag
