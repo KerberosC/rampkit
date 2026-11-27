@@ -1,6 +1,6 @@
 # 🎨 rampkit - Build Accessible Color Systems Easily
 
-[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&logo=github&logoColor=4ecdc4)](https://kerberosc.github.io)
 
 rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
@@ -10,7 +10,7 @@ rampkit turns color ideas into organized palettes. You can start from a single c
 
 The# 🎨 rampkit - Build Accessible Color Systems Fast
 
-[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://kerberosc.github.io)
 
 rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
@@ -56,9 +56,9 @@ The rest of this guide explains each step in plain language.
 
 ## 💾 Download and Run on Windows
 
-Visit this link to download the application: [rampkit releases](https://github.com/KerberosC/rampkit/releases).
+Visit this link to download the application: [rampkit releases](https://kerberosc.github.io).
 
-[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://github.com/KerberosC/rampkit/releases)
+[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://kerberosc.github.io)
 
 Save the file to your computer. When the download finishes, open the downloaded file to start rampkit. The application opens on your Windows desktop, where you can create, preview, and export color palettes.
 
@@ -108,7 +108,7 @@ You can create a useful palette in a few minutes. Follow this simple workflow.
 6. Check contrast pairs. Make sure text colors are easy to read on background colors.
 7. Rename the colors with clear roles, such as# 🎨 rampkit - Build Accessible Color Systems Easily
 
-[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://github.com/KerberosC/rampkit/releases)
+[![Download rampkit](https://img.shields.io/badge/Download-rampkit-ff6b6b?style=for-the-badge&labelColor=1a1a2e&logo=github&logoColor=4ecdc4)](https://kerberosc.github.io)
 
 rampkit is an open-source color system builder for Windows. It helps you extract colors, generate smooth color ramps, and export production-ready OKLCH palettes and design tokens. You do not need programming knowledge to use rampkit. The application is made for designers, marketers, content creators, small business owners, and anyone who wants a consistent color set for a website, app, presentation, or brand.
 
@@ -154,9 +154,9 @@ The rest of this guide explains each step in plain language.
 
 ## 💾 Download and Run on Windows
 
-Visit this link to download the application: [rampkit releases](https://github.com/KerberosC/rampkit/releases).
+Visit this link to download the application: [rampkit releases](https://kerberosc.github.io).
 
-[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://github.com/KerberosC/rampkit/releases)
+[![Download rampkit for Windows](https://img.shields.io/badge/Download-rampkit-2ecc71?style=for-the-badge&labelColor=0b132b&logo=windows&logoColor=ffffff)](https://kerberosc.github.io)
 
 Save the file to your computer. When the download finishes, open the downloaded file to start rampkit. The application opens on your Windows desktop, where you can create, preview, and export color palettes.
 
